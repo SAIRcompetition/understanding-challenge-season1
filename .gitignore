@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Internal design notes, parameters, and review logs
+design/
+
+# Detailed rules, not published: only the overview is tracked
+rules/*
+!rules/overview.md
