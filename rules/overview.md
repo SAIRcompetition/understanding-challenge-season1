@@ -37,8 +37,9 @@ Open Math OS: every team can apply for a team edition at [openmathmodel.org](htt
 | When | What happens |
 |---|---|
 | Dec 10, 2026 | Registration opens for participants and judges. Team formation and problem proposals open. |
-| Jan 10, 2027 | Registration and problem proposals close. The problem list is published. Problem selection opens. |
-| Jan 20, 2027 | Team formation and problem selection close. Teams and problems are final. Submission opens. |
+| Jan 10, 2027 | Registration and problem proposals close. |
+| Jan 13, 2027 | The problem list is published. Problem selection opens. |
+| Jan 25, 2027 | Team formation and problem selection close. Teams and problems are final. Submission opens. |
 | Mar 5, 2027 | Submission deadline. |
 | Mar 5 to Mar 26, 2027 | Judges review the entries. |
 | Mar 31, 2027 | Results. Every team receives its reviews. |

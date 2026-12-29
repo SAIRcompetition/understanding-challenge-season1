@@ -14,7 +14,7 @@ The Understanding Challenge is an online competition co-organized by [Susquehann
 | File | What it is |
 |---|---|
 | [`rules/overview.md`](rules/overview.md) | The introduction, key dates, and FAQ |
-| [`problems/README.md`](problems/README.md) | How to propose a problem, and the problem page template. The list is published on January 10, 2027. |
+| [`problems/README.md`](problems/README.md) | How to propose a problem, and the problem page template. The list is published on January 13, 2027. |
 
 ## Acknowledgement
 

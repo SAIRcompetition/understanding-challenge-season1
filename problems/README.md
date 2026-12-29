@@ -1,6 +1,6 @@
 # Understanding Challenge: Problem List
 
-The problem list is published on January 10, 2027, with the Lean and Mathlib versions to use. Each problem has one page, in the form below.
+The problem list is published on January 13, 2027, with the Lean and Mathlib versions to use. Each problem has one page, in the form below.
 
 ## Propose a problem
 
